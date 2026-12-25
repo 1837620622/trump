@@ -123,7 +123,7 @@ wrangler secret put PUSHPLUS_TOKEN
   <img src="assets/qrcode.png" alt="群组二维码" width="300">
 </p>
 
-> 📧 联系方式：**传康KK** | 微信：**1837620622**
+> 📧 联系方式：**传康KK** | 邮箱：**chuankangkk1@gmail.com**
 
 ## 📄 License
 

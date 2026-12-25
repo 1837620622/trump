@@ -228,7 +228,7 @@ async function formatTweetMessage(item) {
 <br/>
 <p style="color:#999;font-size:12px;">━━━━━━━━━━</p>
 <p style="color:#ffa500;"><b>🚀 万能程序员 传康KK</b></p>
-<p style="color:#1890ff;">📱 微信：1837620622</p>`;
+<p style="color:#1890ff;">📧 邮箱：chuankangkk1@gmail.com</p>`;
 
   return { message, translatedTitle };
 }
